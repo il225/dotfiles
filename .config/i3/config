@@ -335,12 +335,14 @@ exec xscreensaver -no-splash
 #: Display Resolution (set here just in case)
 exec_always xrander --output eDP-1 --mode 1920x1080 --scale 1.5
 
+# this is for when I present
+# that is few and far between
+# i3 on multi-monitor is actually great
+# just weird when very temporary
 workspace 10 output HDMI-1
 
-
 #: Turn on Nighlight
-#exec redshift -c ~/.config/redshift/redshift.conf
-# broken and weird
+exec redshift -t 5700:2900 -c ~/.config/redshift/redshift.conf
 
 #: Start SXHKD for Keybinds (in the config file)
 exec sxhkd -c ~/.config/sxhkd/sxhkdrc &
